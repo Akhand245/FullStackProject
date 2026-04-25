@@ -25,7 +25,7 @@ const ProductCard = ({ product }) => {
     : 0;
 
   const handleAddToCart = (e) => {
-    e.preventDefault();
+    // e.preventDefault();
     if (!user) {
       addToast('Please login to add items to cart 🔐', 'info');
       return;
@@ -35,7 +35,7 @@ const ProductCard = ({ product }) => {
   };
 
   const handleWishlist = (e) => {
-    e.preventDefault();
+    // e.preventDefault();
     if (!user) { addToast('Please login to use wishlist', 'info'); return; }
     toggleWishlist(product._id);
   };

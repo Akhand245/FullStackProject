@@ -4,7 +4,7 @@ dotenv.config();
 
 const User = require('./models/User');
 
-// 👇 Your admin email
+//Your admin email
 const ADMIN_EMAIL = 'santunandi523@gmail.com';
 
 const makeAdmin = async () => {
